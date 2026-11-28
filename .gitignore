@@ -12,6 +12,15 @@ dist
 dist-ssr
 *.local
 
+# secrets (real values under kisisel/offline-credentials — never commit)
+.env
+.env.*
+!.env.example
+
+# local API data (may contain real financial records)
+api/data/*.json
+!api/data/*.example.json
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
